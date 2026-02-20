@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RicercaCouni Italiani</title>
+    <script defer src="script.js"></script>
+    <link rel="stylesheet" href="stileCSS.css">
+</head>
+<body>      
+    <header>
+        <section>
+            <h1>
+                Ricerca Comuni Italiani
+            </h1>
+        </section>
+    </header>
+    <main>
+        <section>
+            <h2>
+                Ricerca per comune
+            </h2>
+            <form id="formComuni">
+            <fieldset>
+                <legend>
+                    Ricerca
+                </legend>
+                <label for="barra ricerca">Cerca:</label>
+                <input type="text" id="barra ricerca" placeholder="esempio: Milano">
+                <label for="filtro regione">Regione:</label>
+                <input type="text" id="filtro regione">
+                <label for="filtro provincia">Provincia:</label>
+                <input type="text" id="filtro provincia">
+                <button type="button" onclick="cerca()">Cerca</button>
+            </fieldset>
+            <section>
+                <h2>
+                    Lista Risultati
+                </h2>
+                <div class="listaRisultati" id="listaRisultati"></div>
+            </section>
+        </form>
+        </section>
+    </main>
+</body>
+</html>

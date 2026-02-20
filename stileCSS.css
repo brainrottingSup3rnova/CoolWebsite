@@ -1,0 +1,140 @@
+* {
+    margin: 10; 
+    padding: 10; 
+    box-sizing: border-box; 
+    font-family: Arial, Helvetica, sans-serif; 
+}
+
+header {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    color: #5d3ebc;
+    background-color: #ede8ff;
+    padding: 20px 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    
+    font-family: Arial, Helvetica, sans-serif; 
+}
+
+main {
+    flex: 1;
+    justify-content: center ;
+    display: flex;
+    align-items: center;
+}
+
+fieldset  {
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    gap: 12px;
+    
+    font-family: Arial, Helvetica, sans-serif; 
+    color: #7960c4;
+
+    border-radius: 10px;
+}
+
+button {
+    width: 100px;
+    height: 30px;
+
+    background-color: #5d3ebc;
+    color: white;
+
+    border: none;
+    border-radius: 4px;
+
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #462a8c;
+}
+
+input {
+    flex: 1;
+    padding: 6px 8px;
+
+    width: 100px;
+    height: 30px;
+
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #5d3ebc;
+}
+
+h2 {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+
+    color: #7960c4;
+}
+
+label {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+
+    color: #7960c4;
+
+    font-weight: 600;
+}
+
+.listaRisultati {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 12px;
+    align-items: left;
+
+    width: 95vh;
+    height: 50vh;
+    min-width: 300px;
+
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+
+    overflow-y: auto;
+
+    color: #7960c4;
+}
+
+.listaRisultati div {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+
+    padding: 6px;
+    border-bottom: 1px solid #ccc;
+
+    background-color: white;
+
+    transition: background-color 0.2s;
+}
+
+.listaRisultati div:hover {
+    background-color: #f0eaff;
+}
+
+.listaRisultati div:last-child {
+    border-bottom: none;
+}
